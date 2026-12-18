@@ -69,3 +69,14 @@
   <script src="script.js"></script>
 </body>
 </html>
+<input type="text" id="searchInput" placeholder="🔍 Search for a book... e.g. Atomic Habits" style="width:100%; padding:0.7rem; margin:1rem 0; border-radius:5px; border:1px solid #ccc;">
+
+<div style="background:#f9e79f; padding:1rem; border-radius:8px; margin:1rem 0;">
+  <h3>🛒 Your Cart (<span id="cartCount">0</span>)</h3>
+  <div id="cartList"><p>No books yet.</p></div>
+  <p id="cartTotal"><strong>Total: GH₵ 0</strong></p>
+</div>
+<div class="menu-item" data-category="productivity">
+  <h3>Atomic Habits - GH₵ 85</h3><p>James Clear</p>
+  <button class="btn" onclick="addToCart('Atomic Habits', 85)">Add to Cart</button>
+</div>
