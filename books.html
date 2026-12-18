@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King Jeho's Bookshop - Books & Order</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">📚 King Jeho's</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="books.html" class="active">Books & Order</a></li>
+      </ul>
+      <button id="themeBtn">🌙 Dark Mode</button>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Our Book Collection</h1>
+      <p>Filter by category to find what you need.</p>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="productivity">Productivity</button>
+        <button class="filter-btn" data-filter="novel">Novels</button>
+        <button class="filter-btn" data-filter="school">School / Bible</button>
+      </div>
+      <div class="menu-list">
+        <div class="menu-item" data-category="productivity"><h3>Atomic Habits - GH₵ 85</h3><p>James Clear</p></div>
+        <div class="menu-item" data-category="productivity"><h3>Deep Work - GH₵ 90</h3><p>Cal Newport</p></div>
+        <div class="menu-item" data-category="productivity"><h3>Eat That Frog - GH₵ 65</h3><p>Brian Tracy</p></div>
+        <div class="menu-item" data-category="novel"><h3>Things Fall Apart - GH₵ 60</h3><p>Chinua Achebe</p></div>
+        <div class="menu-item" data-category="novel"><h3>Americanah - GH₵ 80</h3><p>Chimamanda Ngozi Adichie</p></div>
+        <div class="menu-item" data-category="school"><h3>English Dictionary - GH₵ 120</h3><p>Oxford</p></div>
+        <div class="menu-item" data-category="school"><h3>Holy Bible (KJV) - GH₵ 150</h3><p>King James Version</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>Order / Ask For A Book</h2>
+      <form id="orderForm">
+        <label for="name">Your Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="055 240 7019" required>
+        <label for="food">Choose Book:</label>
+        <select id="food" name="food" required>
+          <option value="">-- Select a Book --</option>
+          <option value="Atomic Habits">Atomic Habits - GH₵ 85</option>
+          <option value="Deep Work">Deep Work - GH₵ 90</option>
+          <option value="Eat That Frog">Eat That Frog - GH₵ 65</option>
+          <option value="Things Fall Apart">Things Fall Apart - GH₵ 60</option>
+          <option value="Americanah">Americanah - GH₵ 80</option>
+          <option value="English Dictionary">English Dictionary - GH₵ 120</option>
+          <option value="Holy Bible">Holy Bible - GH₵ 150</option>
+          <option value="Other">Other - I will write it below</option>
+        </select>
+        <label for="message">Book Name If Not Listed / Delivery Area:</label>
+        <textarea id="message" name="message" rows="3" placeholder="e.g. I need Rich Dad Poor Dad, deliver to KNUST"></textarea>
+        <p id="formError" class="error"></p>
+        <button type="submit" class="btn">Place Order</button>
+        <p id="formSuccess" class="success"></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 King Jeho's Bookshop - Kumasi</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

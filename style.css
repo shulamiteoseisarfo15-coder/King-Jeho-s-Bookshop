@@ -1,0 +1,37 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #fdf6e9; color: #222; }
+body.dark { background: #1a1a1a; color: #fff; }
+body.dark .card, body.dark .menu-item, body.dark form { background: #333; color: #fff; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: #2c3e50; color: white; flex-wrap: wrap; }
+.logo { color: white; font-size: 1.5rem; font-weight: bold; text-decoration: none; }
+.nav-links { display: flex; list-style: none; gap: 1.5rem; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a.active { text-decoration: underline; }
+.menu-toggle { display: none; font-size: 1.5rem; background: none; border: none; color: white; cursor: pointer; }
+#themeBtn { padding: 0.5rem 1rem; border: none; border-radius: 5px; cursor: pointer; }
+.hero { text-align: center; padding: 3rem 1rem; background: #f9e79f; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 1rem; }
+.btn { display: inline-block; background: #e67e22; color: white; padding: 0.7rem 1.5rem; text-decoration: none; border-radius: 5px; border: none; cursor: pointer; margin-top: 1rem; }
+.section-title { text-align: center; margin: 2rem 0 0; }
+.about { max-width: 700px; margin: 2rem auto; padding: 0 1rem; }
+.about ul { list-style: none; margin-top: 0.5rem; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; padding: 2rem; }
+.card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3, .card p { padding: 0.5rem 1rem; }
+.menu-list { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem; }
+.menu-item { background: white; padding: 1rem; border-radius: 8px; flex: 1 1 200px; }
+.filter-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem; }
+.filter-btn { padding: 0.5rem 1rem; cursor: pointer; border-radius: 20px; border: 1px solid #2c3e50; background: white; }
+.filter-btn.active { background: #2c3e50; color: white; }
+form { max-width: 500px; margin: 2rem auto; display: flex; flex-direction: column; gap: 0.5rem; background: white; padding: 1.5rem; border-radius: 10px; }
+form input, form select, form textarea { padding: 0.7rem; border: 1px solid #ccc; border-radius: 5px; width: 100%; }
+.error { color: red; } .success { color: green; }
+footer { text-align: center; padding: 1.5rem; background: #222; color: white; margin-top: 2rem; }
+@media (max-width: 768px) {
+  .cards { grid-template-columns: 1fr; }
+  .menu-toggle { display: block; }
+  .nav-links { display: none; flex-direction: column; width: 100%; }
+  .nav-links.show { display: flex; }
+  .hero h1 { font-size: 1.6rem; }
+}
